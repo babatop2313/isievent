@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "said@yopmail.com",
+      "password": "$2a$10$SmnL2pewCdAzjsI7dSTIG.bckjItD.dBP4Jdzi.B1DCDvsgZEbiGC",
+      "name": "Said SAID",
+      "id": 1
+    },
+    {
+      "email": "admin@yopmail.com",
+      "password": "dabs123",
+      "name": "Admin User",
+      "id": 2
+    }
+  ]
+}
